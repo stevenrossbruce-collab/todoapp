@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import TaskForm from './components/TaskForm';
 import TaskList from './components/TaskList';
+import KanbanBoard from './components/KanbanBoard';
 import FilterBar from './components/FilterBar';
 import './App.css';
 
@@ -14,6 +15,7 @@ function App() {
     dateRange: 'all',
   });
   const [taskTypes, setTaskTypes] = useState([]);
+  const [viewMode, setViewMode] = useState('kanban'); // 'kanban' or 'list'
 
   // Load tasks on mount
   useEffect(() => {
@@ -127,8 +129,8 @@ function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <h1>✨ My To-Do List ✨</h1>
-        <p>Stay organized and keep smiling!</p>
+        <h1>Task Board</h1>
+        <p>Manage your tasks efficiently with IDOX</p>
       </header>
 
       <main className="app-main">
@@ -136,16 +138,31 @@ function App() {
           <TaskForm onAddTask={addTask} taskTypes={taskTypes} />
           <FilterBar filters={filters} setFilters={setFilters} taskTypes={taskTypes} />
           <div className="action-buttons">
+            <button 
+              onClick={() => setViewMode(viewMode === 'kanban' ? 'list' : 'kanban')} 
+              className="btn"
+              style={{ background: '#0066cc', color: 'white' }}
+            >
+              {viewMode === 'kanban' ? '📋 List View' : '📊 Board View'}
+            </button>
             <button onClick={exportTasks} className="btn btn-export">
               📥 Export Tasks
             </button>
           </div>
-          <TaskList
-            tasks={sortedTasks}
-            onUpdateTask={updateTask}
-            onDeleteTask={deleteTask}
-            taskCount={tasks.length}
-          />
+          {viewMode === 'kanban' ? (
+            <KanbanBoard
+              tasks={sortedTasks}
+              onUpdateTask={updateTask}
+              onDeleteTask={deleteTask}
+            />
+          ) : (
+            <TaskList
+              tasks={sortedTasks}
+              onUpdateTask={updateTask}
+              onDeleteTask={deleteTask}
+              taskCount={tasks.length}
+            />
+          )}
         </div>
       </main>
     </div>

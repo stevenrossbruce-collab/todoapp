@@ -6,9 +6,10 @@
 
 body {
   font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
-  background: linear-gradient(135deg, #FFD700 0%, #FFA500 50%, #FF69B4 100%);
+  background: #f5f7fa;
   min-height: 100vh;
-  padding: 20px;
+  padding: 0;
+  color: #2c3e50;
 }
 
 #root {

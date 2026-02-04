@@ -5,26 +5,28 @@
 .task-count {
   text-align: center;
   font-size: 0.95rem;
-  color: white;
-  background: rgba(255, 255, 255, 0.2);
+  color: #2c3e50;
+  background: #f0f7ff;
   padding: 10px 20px;
-  border-radius: 8px;
+  border-radius: 6px;
   margin-bottom: 20px;
   font-weight: 600;
+  border-left: 4px solid #0066cc;
 }
 
 .empty-state {
   background: white;
-  border-radius: 15px;
+  border-radius: 8px;
   padding: 60px 30px;
   text-align: center;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
 }
 
 .empty-state h2 {
-  font-size: 1.8rem;
-  color: #FF69B4;
+  font-size: 1.6rem;
+  color: #0066cc;
   margin-bottom: 15px;
+  font-weight: 600;
 }
 
 .empty-state p {

@@ -1,9 +1,9 @@
 .filter-bar {
   background: white;
-  border-radius: 15px;
+  border-radius: 8px;
   padding: 20px;
   margin-bottom: 25px;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
 }
 
 .search-box {
@@ -13,17 +13,17 @@
 .search-box input {
   width: 100%;
   padding: 12px 15px;
-  border: 2px solid #FFD700;
-  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
   font-size: 0.95rem;
   transition: all 0.3s ease;
 }
 
 .search-box input:focus {
   outline: none;
-  border-color: #FF69B4;
-  background-color: #fff5f9;
-  box-shadow: 0 0 0 3px rgba(255, 105, 180, 0.1);
+  border-color: #0066cc;
+  background-color: #f0f7ff;
+  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
 }
 
 .filters-grid {
@@ -40,14 +40,14 @@
 
 .filter-group label {
   font-weight: 600;
-  color: #333;
+  color: #2c3e50;
   margin-bottom: 8px;
   font-size: 0.9rem;
 }
 
 .filter-group select {
   padding: 10px 12px;
-  border: 2px solid #FFD700;
+  border: 2px solid #e0e0e0;
   border-radius: 8px;
   font-size: 0.9rem;
   font-family: inherit;
