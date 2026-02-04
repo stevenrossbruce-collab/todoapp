@@ -1,0 +1,53 @@
+.task-list {
+  margin-bottom: 30px;
+}
+
+.task-count {
+  text-align: center;
+  font-size: 0.95rem;
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.empty-state {
+  background: white;
+  border-radius: 15px;
+  padding: 60px 30px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.empty-state h2 {
+  font-size: 1.8rem;
+  color: #FF69B4;
+  margin-bottom: 15px;
+}
+
+.empty-state p {
+  font-size: 1rem;
+  color: #666;
+}
+
+.tasks-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+@media (max-width: 768px) {
+  .empty-state {
+    padding: 40px 20px;
+  }
+
+  .empty-state h2 {
+    font-size: 1.4rem;
+  }
+
+  .empty-state p {
+    font-size: 0.9rem;
+  }
+}

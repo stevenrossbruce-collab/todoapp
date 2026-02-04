@@ -1,0 +1,15 @@
+{
+  "build": {
+    "appId": "com.todo.app",
+    "productName": "ToDoApp",
+    "files": [
+      "build/**/*",
+      "public/electron.js",
+      "public/preload.js",
+      "node_modules/**/*"
+    ],
+    "directories": {
+      "buildResources": "public"
+    }
+  }
+}
